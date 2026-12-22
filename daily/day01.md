@@ -1,6 +1,8 @@
 # Day 1
 
 ## AI vs ML vs DL vs GenAI
+![AI vs ML vs DL vs GenAI](images/day01_circles.png)
+
 - AI: the computer follows rules people wrote. Spell check, FIFA AI players (by difficulty level).
 - ML: the computer learns rules from past data. Uber fare, Swiggy delivery time.
 - DL: the computer learns from raw pictures, sound or text. Shazam, Google Lens.
