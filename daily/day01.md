@@ -11,3 +11,6 @@
 ## Hallucination
 - Asked Claude, with no web search: "How much has Avengers: Doomsday made at the box office so far?" Claude said it did not know. Its training data ends October 2026, and the film came out 18 Dec 2026.
 - The autocomplete in my code editor suggested "$2.3 billion worldwide per Google". Google shows about $975 million (opening weekend, 21 Dec 2026). That was the hallucination: a made-up number with a made-up source.
+
+## LinkedIn post
+https://lnkd.in/p/dPCecSwa
