@@ -45,4 +45,4 @@ Full replies:
 - The combo lets the AI "bat" with up-to-date facts just as a player uses history to play smarter.
 
 ## LinkedIn post
-https://www.linkedin.com/feed/update/urn:li:activity:7541430287713488896/
+https://lnkd.in/p/gSkJDmzM
