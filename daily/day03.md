@@ -78,7 +78,7 @@ In a Large Language Model (LLM), temperature refers to a hyperparameter that con
 
 ## What I learned
 - **Open models, what I cannot do:** I can't run a big open model on my own PC: gpt-oss-120b is 65 GB, 37.5 times bigger than llama3.2 (3.2B, 2.0 GB).
-- **Closed models:** I can only use a closed model like Gemini through the company's API, because the company keeps the model file.
+- **Closed models:** I can only use a closed model like Gemini through the company's API, because the company never shares its weights, the numbers the model learned.
 - **Privacy:** on Ollama my question stays on my PC; on Groq it goes to Groq's computers, so an outside company can read it.
 - **Cost:** all 3 cost ₹0. Ollama costs me PC space and speed but stays private; Groq costs me privacy.
 - **Context window:** it didn't help me pick: all 3 read 131,072 tokens at once.
