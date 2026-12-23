@@ -75,3 +75,22 @@ RAG (Residual Activity Group) refers to a subset of radioactive waste that remai
 
 **Ollama local, temperature (0.2s)**
 In a Large Language Model (LLM), temperature refers to a hyperparameter that controls the output distribution of the model. A lower temperature results in a more focused and specific output, while a higher temperature produces a more diverse and general output.
+
+## What I learned
+- **Open models, what I cannot do:** I can't run a big open model on my own PC: gpt-oss-120b is 65 GB, 37.5 times bigger than llama3.2 (3.2B, 2.0 GB).
+- **Closed models:** I can only use a closed model like Gemini through the company's API, because the company keeps the model file.
+- **Privacy:** on Ollama my question stays on my PC; on Groq it goes to Groq's computers, so an outside company can read it.
+- **Cost:** all 3 cost ₹0. Ollama costs me PC space and speed but stays private; Groq costs me privacy.
+- **Context window:** it didn't help me pick: all 3 read 131,072 tokens at once.
+- **Free limits:** Ollama has no limit. Groq's free tier gives 100 questions a day and 8,000 tokens a minute per model; question 101 gets a rate limit error until it resets.
+- **langchain-core:** gives every model the same invoke function, so switching from Groq to Ollama is a one-line change in .env.
+- **langchain:** without it, every new model brand needs its own import, if and return line in get_llm; with it, one init_chat_model line covers every brand.
+- **langchain-groq, langchain-ollama:** they let me use the same invoke function for both brands in one line.
+- **LangGraph:** without it, I'd write the if/else statements and the while loop myself, to pick the next node from each node's output.
+- **LangSmith:** without it, I'd only see the final answer, not which step went wrong.
+- **Ollama in LangChain:** an Ollama model on my own PC can also pick and run tools (llama3.2 lists "tools" in `ollama show`).
+- **Groq models:** 11 models; 4 answer questions, and I picked the biggest, gpt-oss-120b, which reads 131,072 tokens at once.
+- **Gemini in LangChain:** ChatGoogleGenerativeAI fits get_llm, because it answers to the same invoke function; Google's own genai.Client doesn't.
+- **LangChain overview:** LangChain is for building agents: create_agent joins a model, tools and a prompt, on top of LangGraph, with LangSmith to debug.
+- **Starter code:** ran as given: groq 0.4s, local llama3.2 2.0s, on "What is generative AI? Answer in one line."
+
