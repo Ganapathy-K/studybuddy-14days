@@ -44,5 +44,11 @@ Full replies:
 - He then uses those stats to craft the perfect innings plan (generation) for today's game.
 - The combo lets the AI "bat" with up-to-date facts just as a player uses history to play smarter.
 
+## Max tokens
+- Max tokens caps how long one answer can be. gpt-oss-120b, temperature 0, "Explain what RAG is in 3 short lines.":
+  - Set to 50: the answer stopped mid-word: "- **RAG (Retrieval-Augmented Generation"
+  - Set to 400: all 3 lines, 111 tokens used.
+- Rate limit is a different cap: 8,000 tokens per minute across all questions on Groq's free tier.
+
 ## LinkedIn post
 https://lnkd.in/p/gSkJDmzM
