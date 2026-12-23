@@ -43,3 +43,6 @@ Full replies:
 - RAG is like a cricketer who checks the archive of old match scores (retrieval) before stepping onto the pitch.
 - He then uses those stats to craft the perfect innings plan (generation) for today's game.
 - The combo lets the AI "bat" with up-to-date facts just as a player uses history to play smarter.
+
+## LinkedIn post
+https://www.linkedin.com/feed/update/urn:li:activity:7541430287713488896/
