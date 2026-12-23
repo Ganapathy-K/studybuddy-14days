@@ -94,3 +94,5 @@ In a Large Language Model (LLM), temperature refers to a hyperparameter that con
 - **LangChain overview:** LangChain is for building agents: create_agent joins a model, tools and a prompt, on top of LangGraph, with LangSmith to debug.
 - **Starter code:** ran as given: groq 0.4s, local llama3.2 2.0s, on "What is generative AI? Answer in one line."
 
+## LinkedIn post
+https://lnkd.in/p/gwTzFNFM
