@@ -42,3 +42,6 @@ First run, college level (first prompt):
 - **Output parser:** the LLM's answer comes with extra details, like the model name and the number of tokens used. `StrOutputParser` keeps only the text.
 - **Batch:** `.invoke()` runs 1 topic; `.batch()` runs many topics at the same time.
 - **Clear topic:** with the topic `temperature`, the LLM explained physics. With `temperature of an LLM`, it explained the LLM setting.
+
+## LinkedIn post
+https://lnkd.in/p/gu_gkkVE
