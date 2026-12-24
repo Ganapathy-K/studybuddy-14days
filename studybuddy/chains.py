@@ -10,7 +10,7 @@ explain_prompt = ChatPromptTemplate.from_messages([
     ("human", "Explain {topic}."),
 ])
 points_prompt = ChatPromptTemplate.from_template(
-    "Turn this into 3 short revision bullet points:\n\n{text}"
+    "Turn this into 3 short revision bullet points. Use simple words, at most 12 words per point:\n\n{text}"
 )
 
 explain_chain = explain_prompt | llm | StrOutputParser()
