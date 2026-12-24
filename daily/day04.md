@@ -14,6 +14,13 @@ Script: `day04_starter.py`. `study_chain` ran on 3 topics with `.batch()`, at co
 
 ## Revision points from `study_chain`
 
+**Temperature of an LLM, school level (final prompt: simple words, at most 12 words per point)**
+- Temperature sets how creative or predictable the model’s text is.
+- Low temperature = safe, clear, repeats common wording.
+- High temperature = random, surprising, imaginative, gives varied responses.
+
+First run, college level (first prompt):
+
 **Tokens**
 - **Token = basic unit** – a word, sub‑word piece, punctuation, or single character that the model reads.
 - **Tokenization** – the input sentence is split into tokens using a fixed vocabulary, then each token is turned into a numeric ID for the model.
