@@ -6,3 +6,6 @@
 - **`with_structured_output()`:** the LLM fills in my Pydantic model.
 - **Check the result:** a field can still hold a wrong value, so my code checks that `correct_index` is 0 to 3.
 - **Everyday uses:** pull a name out of an email, mark an email as a complaint or a question, make a quiz.
+
+## LinkedIn post
+https://lnkd.in/p/giMm2AcF
