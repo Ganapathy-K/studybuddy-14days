@@ -7,3 +7,6 @@
 - **Chat history:** my code sends the whole list of messages on every turn, so the LLM can use my earlier messages.
 - **Cost of history:** turns 1, 2, 3 and 4 send 1, 3, 5 and 7 messages, plus the system message. More messages mean more tokens, slower replies and a fuller context window.
 - **Persona:** the system message tells StudyBuddy to be friendly, ask a question after every explanation, and never make up an answer. Trimming never drops it.
+
+## LinkedIn post
+https://lnkd.in/p/gQWqFsb7
