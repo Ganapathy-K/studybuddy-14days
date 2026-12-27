@@ -7,3 +7,6 @@
 - **Streamlit:** it turns plain Python into a web app, and runs the whole file again on every click.
 - **Chat elements:** `st.chat_input` takes my question, and `st.chat_message` shows the reply.
 - **API key:** it stays in the `.env` file, never on GitHub.
+
+## LinkedIn post
+https://lnkd.in/p/gV2epKjt
