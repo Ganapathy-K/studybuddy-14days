@@ -1,0 +1,57 @@
+My notes, days 1 to 7
+
+Day 1: AI basics and tokens
+- AI: the computer follows rules people wrote. Spell check, FIFA AI players (by difficulty level).
+- ML: the computer learns rules from past data. Uber fare, Swiggy delivery time.
+- DL: the computer learns from raw pictures, sound or text. Shazam, Google Lens.
+- GenAI: the computer writes something new. Meta AI on WhatsApp, Google AI Overview.
+- Tokens and the context window: a token is a word or part of a word; the context window is the most tokens the LLM can read at once (131,072 for gpt-oss-120b). "Explain what RAG is in 3 short lines." = 8 words → 11 tokens; "rag" is 1 token, "RAG" is 2 (R + AG).
+- Short history: GPT-2 (2019) and GPT-3 (2020) only predicted the next token; ChatGPT (2022) added instruction tuning and RLHF, so it could chat. Today: closed (GPT, Gemini, Claude) and open (Llama, Gemma, Mistral, gpt-oss).
+
+Day 2: Max tokens and rate limits
+- Max tokens caps how long one answer can be. gpt-oss-120b, temperature 0, "Explain what RAG is in 3 short lines.":
+  - Set to 50: the answer stopped mid-word: "- RAG (Retrieval-Augmented Generation"
+  - Set to 400: all 3 lines, 111 tokens used.
+- Rate limit is a different cap: 8,000 tokens per minute across all questions on Groq's free tier.
+
+Day 3: Models, LangChain and LangGraph
+- Open models, what I cannot do: I can't run a big open model on my own PC: gpt-oss-120b is 65 GB, 37.5 times bigger than llama3.2 (3.2B, 2.0 GB).
+- Closed models: I can only use a closed model like Gemini through the company's API, because the company never shares its weights, the numbers the model learned.
+- Privacy: on Ollama my question stays on my PC; on Groq it goes to Groq's computers, so an outside company can read it.
+- Cost: all 3 cost ₹0. Ollama costs me PC space and speed but stays private; Groq costs me privacy.
+- Context window: it didn't help me pick: all 3 read 131,072 tokens at once.
+- Free limits: Ollama has no limit. Groq's free tier gives 100 questions a day and 8,000 tokens a minute per model; question 101 gets a rate limit error until it resets.
+- langchain-core: gives every model the same invoke function, so switching from Groq to Ollama is a one-line change in .env.
+- langchain: without it, every new model brand needs its own import, if and return line in get_llm; with it, one init_chat_model line covers every brand.
+- langchain-groq, langchain-ollama: they let me use the same invoke function for both brands in one line.
+- LangGraph: without it, I'd write the if/else statements and the while loop myself, to pick the next node from each node's output.
+- LangSmith: without it, I'd only see the final answer, not which step went wrong.
+- Ollama in LangChain: an Ollama model on my own PC can also pick and run tools (llama3.2 lists "tools" in ollama show).
+- Groq models: 11 models; 4 answer questions, and I picked the biggest, gpt-oss-120b, which reads 131,072 tokens at once.
+- Gemini in LangChain: ChatGoogleGenerativeAI fits get_llm, because it answers to the same invoke function; Google's own genai.Client doesn't.
+- LangChain overview: LangChain is for building agents: create_agent joins a model, tools and a prompt, on top of LangGraph, with LangSmith to debug.
+
+Day 4: Chains and prompt templates
+In a workflow, I decide the steps. In an agent, the LLM decides the steps.
+- Prompt template: a prompt with a gap in it, such as {topic}. The student gives the topic, and my prompt template decides how the LLM answers.
+- LCEL (LangChain Expression Language): in prompt | model | parser, each | hands the result on its left to the step on its right.
+- Output parser: the LLM's answer comes with extra details, like the model name and the number of tokens used. StrOutputParser keeps only the text.
+- Batch: .invoke() runs 1 topic; .batch() runs many topics at the same time.
+- Clear topic: with the topic temperature, the LLM explained physics. With temperature of an LLM, it explained the LLM setting.
+
+Day 5: Structured output
+- Free text vs fields: in free text, my code can't hide the correct answer. With fields, it can.
+- with_structured_output(): the LLM fills in my Pydantic model.
+- Check the result: a field can still hold a wrong value, so my code checks that correct_index is 0 to 3.
+- Everyday uses: pull a name out of an email, mark an email as a complaint or a question, make a quiz.
+
+Day 6: Chat history
+- LLMs are stateless: every call starts from zero.
+- Chat history: my code sends the whole list of messages on every turn, so the LLM can use my earlier messages.
+- Cost of history: turns 1, 2, 3 and 4 send 1, 3, 5 and 7 messages, plus the system message. More messages mean more tokens, slower replies and a fuller context window.
+- Persona: the system message tells StudyBuddy to be friendly, ask a question after every explanation, and never make up an answer. Trimming never drops it.
+
+Day 7: Streamlit
+- Streamlit: it turns plain Python into a web app, and runs the whole file again on every click.
+- Chat elements: st.chat_input takes my question, and st.chat_message shows the reply.
+- API key: it stays in the .env file, never on GitHub.
