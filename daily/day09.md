@@ -11,3 +11,6 @@
 - **Challenge, cosine similarity:** I compared 6 sentences, 3 about RAG and 3 about something else. Every RAG pair scored higher (0.180 to 0.459) than any RAG sentence paired with an unrelated one (0.133 at most).
 - **Surprising pair:** "RAG finds the right passage before the LLM answers." and "Retrieval gives a language model facts it was not trained on." are both about RAG, but scored only 0.180.
 - **Project task:** `studybuddy/kb.py` now has `split_docs(docs)` and `get_embeddings()`.
+
+## LinkedIn post
+https://lnkd.in/p/gs3rQruz
