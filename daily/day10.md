@@ -12,3 +12,6 @@
 - **k=2 or k=6:** for "What is chunking in RAG?", k=2 missed the right chunk and k=6 found it.
 - **Normal search or MMR:** for the same question with k=6, normal search found the right chunk and MMR didn't. MMR picked chunks that were different from each other, but some were off topic, like my notes on rate limits.
 - **Project task:** `studybuddy/kb.py` now has `build_index()` and `get_retriever()`. I ran it twice, and the store still had 37 chunks, so there were no duplicates.
+
+## LinkedIn post
+https://lnkd.in/p/gQa2te-M
