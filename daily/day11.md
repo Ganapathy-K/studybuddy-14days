@@ -9,7 +9,7 @@
 | How does RAG help an LLM give better answers? | wikipedia_rag.pdf, page 1 |
 | What is chunking in RAG? | wikipedia_rag.pdf, page 4 |
 | What is overfitting? | I don't know from these notes. |
-| Who won the 2022 FIFA World Cup? | I don't know from these notes. |
+| Who won the 2026 FIFA World Cup? | I don't know from these notes. |
 
 A text file has no pages, so `my_notes.txt` has no page number.
 
