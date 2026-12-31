@@ -10,7 +10,7 @@ IN_NOTES = [
     "How does RAG help an LLM give better answers?",
     "What is chunking in RAG?",
 ]
-NOT_IN_NOTES = ["What is overfitting?", "Who won the 2022 FIFA World Cup?"]
+NOT_IN_NOTES = ["What is overfitting?", "Who won the 2026 FIFA World Cup?"]
 
 for question in IN_NOTES + NOT_IN_NOTES:
     print("\n" + question)
