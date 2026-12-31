@@ -16,3 +16,6 @@ A text file has no pages, so `my_notes.txt` has no page number.
 - **What I changed:** at first, some answers didn't name the file, and "I don't know" still came with sources. I made the prompt stricter and set the temperature to 0. I also changed k from 4 to 6, because the right chunk for "What is chunking in RAG?" is 5th.
 - **Closed-book or open-book:** I asked "How many messages does my StudyBuddy chat send on turn 4?" The LLM alone couldn't answer. With my notes, it said 7.
 - **Project task:** `studybuddy/rag.py` has `rag_chain`, and the app has an "Ask my notes" mode that shows the answer, with the sources in an expander. This is StudyBuddy v0.2.
+
+## LinkedIn post
+https://lnkd.in/p/gTHGphKi
